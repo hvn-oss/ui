@@ -1,13 +1,13 @@
-import "./style.css";
+import "../style.css";
 
 export default function HomePage() {
   return (
     <main className="starter">
       <section id="center" aria-labelledby="welcome-title">
         <div className="hero">
-          <img className="base" src="/stack.svg" width="170" height="179" alt="" />
-          <img className="framework" src="/react.svg" alt="React logo" />
-          <img className="void" src="/void.svg" alt="Void logo" />
+          <img className="base" src="/ui/stack.svg" width="170" height="179" alt="" />
+          <img className="framework" src="/ui/react.svg" alt="React logo" />
+          <img className="void" src="/ui/void.svg" alt="Void logo" />
         </div>
         <div className="starter-intro">
           <h1 id="welcome-title">Welcome to Void</h1>
@@ -24,7 +24,7 @@ export default function HomePage() {
       <section id="next-steps" aria-label="Resources">
         <div id="docs">
           <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
+            <use href="/ui/icons.svg#documentation-icon"></use>
           </svg>
           <h2>Documentation</h2>
           <p>Your questions, answered</p>
@@ -36,7 +36,7 @@ export default function HomePage() {
             </li>
             <li>
               <a href="https://react.dev/" target="_blank" rel="noreferrer">
-                <img className="button-icon" src="/react.svg" alt="" />
+                <img className="button-icon" src="/ui/react.svg" alt="" />
                 Learn more
               </a>
             </li>
@@ -44,7 +44,7 @@ export default function HomePage() {
         </div>
         <div id="social">
           <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
+            <use href="/ui/icons.svg#social-icon"></use>
           </svg>
           <h2>Connect with us</h2>
           <p>Join the Void community</p>
@@ -52,7 +52,7 @@ export default function HomePage() {
             <li>
               <a href="https://github.com/voidzero-dev/void" target="_blank" rel="noreferrer">
                 <svg className="button-icon" role="presentation" aria-hidden="true">
-                  <use href="/icons.svg#github-icon"></use>
+                  <use href="/ui/icons.svg#github-icon"></use>
                 </svg>
                 GitHub
               </a>
@@ -60,7 +60,7 @@ export default function HomePage() {
             <li>
               <a href="https://discord.gg/cC6TEVFKSx" target="_blank" rel="noreferrer">
                 <svg className="button-icon" role="presentation" aria-hidden="true">
-                  <use href="/icons.svg#discord-icon"></use>
+                  <use href="/ui/icons.svg#discord-icon"></use>
                 </svg>
                 Discord
               </a>
@@ -68,7 +68,7 @@ export default function HomePage() {
             <li>
               <a href="https://x.com/deploytovoid" target="_blank" rel="noreferrer">
                 <svg className="button-icon" role="presentation" aria-hidden="true">
-                  <use href="/icons.svg#x-icon"></use>
+                  <use href="/ui/icons.svg#x-icon"></use>
                 </svg>
                 X.com
               </a>
@@ -76,7 +76,7 @@ export default function HomePage() {
             <li>
               <a href="https://bsky.app/profile/voidzero.dev" target="_blank" rel="noreferrer">
                 <svg className="button-icon" role="presentation" aria-hidden="true">
-                  <use href="/icons.svg#bluesky-icon"></use>
+                  <use href="/ui/icons.svg#bluesky-icon"></use>
                 </svg>
                 Bluesky
               </a>

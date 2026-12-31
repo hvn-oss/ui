@@ -19,5 +19,9 @@ export default defineConfig({
     name: "hvn-ui",
     workers_dev: true,
     preview_urls: false,
+    routes: [
+      { pattern: "hvn-oss.com/ui", zone_name: "hvn-oss.com" },
+      { pattern: "hvn-oss.com/ui/*", zone_name: "hvn-oss.com" },
+    ],
   },
 });
