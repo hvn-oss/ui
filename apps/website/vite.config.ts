@@ -1,13 +1,13 @@
 import cloudflare from "@cloudflare/oxlint-config/vite-plus";
+import { routingLint } from "@hvn-oss/routing/lint";
 import { defineConfig } from "vite-plus";
 import { voidPlugin } from "void";
 import { voidReact } from "@void/react/plugin";
+import { app, identity } from "./app.js";
 
 export default defineConfig({
-  build: {
-    assetsDir: "ui/assets",
-  },
   lint: {
+    ...routingLint(identity),
     options: { typeAware: true, typeCheck: true },
     extends: [cloudflare],
     env: cloudflare.env,
@@ -22,5 +22,5 @@ export default defineConfig({
   fmt: {
     ignorePatterns: ["db/migrations/meta/**"],
   },
-  plugins: [voidPlugin(), voidReact({ react: { compiler: true } })],
+  plugins: [app.plugin, voidPlugin(), voidReact({ react: { compiler: true } })],
 });

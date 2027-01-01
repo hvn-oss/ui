@@ -23,3 +23,5 @@ permissions:
     skills: true
   void:
     skills: [void]
+minimumReleaseAgeExclude:
+  - "@hvn-oss/routing@0.1.0"
