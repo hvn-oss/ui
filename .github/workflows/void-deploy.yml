@@ -37,6 +37,8 @@ jobs:
           check-latest: true
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+      - name: Lint and type check
+        run: pnpm --filter website run lint --type-check
       - name: Deploy
         env:
           # Add this scoped token at Settings → Secrets and variables → Actions.
